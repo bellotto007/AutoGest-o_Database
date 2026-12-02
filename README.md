@@ -1,6 +1,8 @@
-##Nome do projeto: 
+#Nome do projeto: 
 
 AutoGestão
+
+#Finalidade
 
 O projeto AutoGestão é um sistema informatizado de gerenciamento para pequenas oficinas mecânicas, 
 criado para organizar o cadastro de clientes e veículos, o registro dos problemas relatados e a elaboração de orçamentos. 
@@ -10,7 +12,7 @@ Nota-se que esse processo é demorado e toma muito tempo de quem faz o registro,
 Sendo assim, o sistema pretende otimizar o processo de registro, garantir maior segurança no armazenamento dos dados e facilitar a consulta de clientes e veículos, 
 inclusive em situações de urgência.
 
-##Principais funcionalidades:
+#Principais funcionalidades:
 
 •	Cadastro de clientes (Nome, telefone, endereço);
 •	Cadastro de veículos (Marca, modelo, ano, placa);
